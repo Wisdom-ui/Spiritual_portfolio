@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisdom Nwosu - Spiritual Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;800&family=Zen+Maru+Gothic:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #FBF9F6; --text-color: #2C2C2C; --heading-color: #1A1A1A;
+            --accent-color: #D9574B; --secondary-color: #6B7A8F; --border-color: #E6E1DA;
+            --card-bg: #FFFFFF; --glass-bg: rgba(251, 249, 246, 0.9);
+            --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.05);
+            --font-heading: 'Playfair Display', serif; --font-body: 'Zen Maru Gothic', sans-serif;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+        body { font-family: var(--font-body); line-height: 1.8; color: var(--text-color); background-color: var(--bg-color); font-weight: 400; }
+        h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--heading-color); font-weight: 600; line-height: 1.2; }
+        header { padding: 8rem 1rem 5rem; text-align: center; background-color: var(--bg-color); }
+        header h1 { font-size: 4rem; font-weight: 400; margin-bottom: 1rem; }
+        header h1 span { font-weight: 800; color: var(--accent-color); }
+        header p { font-size: 1.1rem; color: var(--secondary-color); font-weight: 300; letter-spacing: 0.05em; text-transform: uppercase; }
+        nav { background: var(--glass-bg); backdrop-filter: blur(10px); padding: 1rem; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); position: sticky; top: 0; z-index: 100; text-align: center; }
+        nav a { color: var(--text-color); text-decoration: none; font-family: var(--font-body); font-weight: 500; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.5rem 1rem; margin: 0 0.5rem; transition: color 0.3s ease; }
+        nav a:hover { color: var(--accent-color); }
+        .container { max-width: 900px; margin: 0 auto; padding: 3rem 1.5rem; }
+        section { padding: 4rem 0; border-bottom: 1px solid var(--border-color); opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+        section.visible { opacity: 1; transform: translateY(0); }
+        h2 { font-size: 2.5rem; font-weight: 400; margin-bottom: 2rem; }
+        h3 { font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 1rem; }
+        h4 { font-size: 1.1rem; font-weight: 700; margin-top: 1.5rem; margin-bottom: 0.5rem; color: var(--secondary-color); }
+        p { margin-bottom: 1.5rem; font-size: 1.05rem; font-weight: 300; }
+        .reflection-box { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 2px; padding: 2.5rem; margin: 2.5rem 0; box-shadow: var(--shadow-soft); position: relative; }
+        .reflection-box::before { content: ''; position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: var(--accent-color); }
+        .reflection-box h4 { margin-top: 0; color: var(--accent-color); font-family: var(--font-heading); }
+        .video-card { margin-top: 2rem; background: var(--heading-color); border-radius: 2px; padding: 3rem 2rem; text-align: center; color: var(--bg-color); transition: transform 0.3s ease; }
+        .video-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-soft); }
+        .video-card .play-icon { font-size: 3rem; color: var(--accent-color); display: block; margin-bottom: 1rem; }
+        .video-card p { font-family: var(--font-heading); font-size: 1.3rem; margin-bottom: 1.5rem; color: var(--bg-color); }
+        .video-link { display: inline-block; padding: 1rem 2rem; background: var(--bg-color); color: var(--heading-color); text-decoration: none; font-family: var(--font-body); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; transition: background 0.3s ease; }
+        .video-link:hover { background: var(--accent-color); color: #ffffff; }
+        ul { margin-bottom: 1.5rem; padding-left: 1.2rem; }
+        li { margin-bottom: 0.8rem; font-weight: 300; }
+        footer { text-align: center; padding: 3rem; font-size: 0.8rem; color: var(--secondary-color); border-top: 1px solid var(--border-color); text-transform: uppercase; letter-spacing: 0.1em; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Spiritual <span>Progression</span></h1>
+        <p>Faith, Agency, and Technical Stewardship</p>
+    </header>
+    <nav>
+        <a href="professional.html">Go to Professional Portfolio</a>
+    </nav>
+    <div class="container">
+        <section id="section-a" class="reveal">
+            <h2>Spiritual Progression</h2>
+            <p>In Information Technology, technical skill without moral character is incomplete. True professional excellence requires aligning daily engineering decisions with enduring spiritual principles. Reflecting on Doctrine and Covenants 58:26 to 28 reinforces that exercising righteous agency means taking ownership of outcomes rather than doing the bare minimum (The Church of Jesus Christ of Latter day Saints, 1981).</p>
+            <h3>Integrity and Data Stewardship</h3>
+            <p>Whether configuring a PostgreSQL database or securing a Linux server, engineers are entrusted with systems that hold real people's information and livelihoods. Applying strict access controls, encryption, and honest documentation is an expression of spiritual integrity, protecting what has been entrusted to my care even when no one is auditing my work.</p>
+            <h3>Courageous Problem Solving</h3>
+            <p>Navigating complex cloud deployments or unfamiliar Linux kernel behaviors often tests patience and confidence. Drawing on President Jeffrey R. Holland’s teaching to choose faith over fear when facing uncertainty helps me approach difficult technical obstacles with calm persistence (Holland, 2021).</p>
+            
+            <!-- NEW ADDED VIDEO -->
+            <div class="video-card">
+                <span class="play-icon">▶</span>
+                <p>Watch: Be Not Afraid, Only Believe (Elder Jeffrey R. Holland)</p>
+                <a href="https://www.churchofjesuschrist.org/study/general-conference/2021/10/14holland?lang=eng" target="_blank" class="video-link">Open Video</a>
+            </div>
+
+            <h3>Grace Under Pressure</h3>
+            <p>Technical environments inevitably produce unexpected errors, tight deadlines, and team friction. Elder Joseph B. Wirthlin’s message on responding to adversity with resilience and charity guides how I collaborate with peers, focusing on shared solutions rather than blame (Wirthlin, 2008).</p>
+        </section>
+        <section id="reflection" class="reveal">
+            <h2>Reflection Activity</h2>
+            <p>As part of this week's refinement, I engaged in a reflective activity to deepen my understanding of how spiritual beliefs and professional practices intertwine. The following insights are drawn from the assigned resources and personal contemplation.</p>
+            <div class="reflection-box">
+                <h4>Insights from President and Sister Kusch</h4>
+                <p>President and Sister Kusch taught that understanding helps us know and feel the why of Heavenly Father’s desires for us. They emphasized that I can do all things through Christ is not just a motto but a lived reality when we seek to understand His will. In a technical context, this means seeking to understand the ethical implications of my work, not just the mechanical steps to complete a task.</p>
+                <div class="video-card">
+                    <span class="play-icon">▶</span>
+                    <p>Watch: I Tell You These Things That Ye May Understand</p>
+                    <a href="https://speeches.ensign.edu/devotional/president-bruce-c-kusch-and-sister-alynda-kusch-01-2023" target="_blank" class="video-link">Open Video</a>
+                </div>
+            </div>
+            <div class="reflection-box">
+                <h4>Insights from Neill F. Marriott: Stand in Truth</h4>
+                <p>Neill F. Marriott powerfully testified that yoking to the Savior brings us peace and confidence. It brings us hope and joy. He is steadfast. He will not fail us. She also noted that our confidence in truth varies according to our connection to God, which is why daily habits are so important. This directly applies to my professional life. My confidence in handling difficult technical challenges is strengthened when I maintain daily spiritual habits that keep me yoked to Christ.</p>
+                <div class="video-card">
+                    <span class="play-icon">▶</span>
+                    <p>Watch: Stand in Truth</p>
+                    <a href="https://speeches.ensign.edu/devotional/neill-foote-marriott-10-2023" target="_blank" class="video-link">Open Video</a>
+                </div>
+            </div>
+            <div class="reflection-box">
+                <h4>Insights from Embracing Differences and Overcoming Contention</h4>
+                <p>The BYU Idaho Leadership Toolkit resource on embracing differences teaches that a universal human need is the desire to belong. It emphasizes that contention is of the devil and that charity is the antidote to contention. In IT, where team friction and differing technical opinions are common, choosing charity and seeking unity through diversity is a Christlike attribute that I strive to cultivate.</p>
+                <div class="video-card">
+                    <span class="play-icon">▶</span>
+                    <p>Watch: Embracing Differences and Overcoming Contention</p>
+                    <a href="https://video.byui.edu/media/t/1_udswg58u" target="_blank" class="video-link">Open Video</a>
+                </div>
+            </div>
+            <h3>Personal Warning Signs and Realignment</h3>
+            <p>Through this reflection, I have gained awareness of personal warning signs that may cause my spiritual beliefs and professional practices to diverge. These include pride in technical expertise and neglecting daily spiritual habits. To realign, I will develop the Christlike attribute of humility by actively seeking input from colleagues and admitting when I do not have the answer. I will protect my daily spiritual habits as essential priorities.</p>
+        </section>
+    </div>
+    <footer><p>&copy; 2024 Wisdom Nwosu. All rights reserved.</p></footer>
+    <script>
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+            });
+        }, { root: null, threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+        revealElements.forEach(element => { revealObserver.observe(element); });
+    </script>
+</body>
+</html>
